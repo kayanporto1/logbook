@@ -1,5 +1,5 @@
 const CACHE = 'fit-v1';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+const SHELL = ['./', './index.html', './manifest.webmanifest', './4-icon-192.png', './5-icon-512.png', './6-apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
     event.waitUntil(
